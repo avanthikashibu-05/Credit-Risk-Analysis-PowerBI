@@ -1,0 +1,43 @@
+Loan_Type_Key,Loan_Purpose,Loan_Grade,Risk_Level
+1,Education,A,Low
+2,Education,B,Low
+3,Education,C,Medium
+4,Education,D,Medium
+5,Education,E,High
+6,Education,F,High
+7,Education,G,High
+8,Medical,A,Low
+9,Medical,B,Low
+10,Medical,C,Medium
+11,Medical,D,Medium
+12,Medical,E,High
+13,Medical,F,High
+14,Medical,G,High
+15,Venture,A,Low
+16,Venture,B,Low
+17,Venture,C,Medium
+18,Venture,D,Medium
+19,Venture,E,High
+20,Venture,F,High
+21,Venture,G,High
+22,Personal,A,Low
+23,Personal,B,Low
+24,Personal,C,Medium
+25,Personal,D,Medium
+26,Personal,E,High
+27,Personal,F,High
+28,Personal,G,High
+29,Debt Consolidation,A,Low
+30,Debt Consolidation,B,Low
+31,Debt Consolidation,C,Medium
+32,Debt Consolidation,D,Medium
+33,Debt Consolidation,E,High
+34,Debt Consolidation,F,High
+35,Debt Consolidation,G,High
+36,Home Improvement,A,Low
+37,Home Improvement,B,Low
+38,Home Improvement,C,Medium
+39,Home Improvement,D,Medium
+40,Home Improvement,E,High
+41,Home Improvement,F,High
+42,Home Improvement,G,High
